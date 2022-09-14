@@ -1,6 +1,5 @@
-<header class="entry-header responsive-max-width">
-<h1 class="entry-title"><strong>What is a VPAT? How to fill out a VPAT?&nbsp;</strong></h1>
-</header>
+
+
 <div class="entry-content">&nbsp;</div>
 <p>Section 508 of the Rehabilitation Act protects the rights of barrier free access to digital information of the disabled population. According to the law, any business entity working with a US federal agency needs to comply with Section 508.</p>
 <p>In order to demonstrate their&nbsp;compliance, businesses and organizations fill out a voluntary template, which is known as VPAT or&nbsp;<strong>Voluntary Product Accessibility Template.</strong></p>
